@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">TriageRay</string>
+    <string name="sample_ai_notice_en">Sample preview output — connect Firebase AI Logic to enable live Gemini chest X-ray analysis.</string>
+    <string name="sample_ai_notice_ar">نتائج معاينة تجريبية — يتطلب تحليل Gemini الفعلي للأشعة تفعيل Firebase AI Logic.</string>
+</resources>

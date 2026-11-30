@@ -1,0 +1,6 @@
+{
+  "name": "TriageRay",
+  "description": "AI-assisted chest X-ray pre-screening and radiology triage dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
